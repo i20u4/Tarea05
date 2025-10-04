@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+#contenedor{
+    border:1px solid black;
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-image: url(img/sw_fondo.jpg);
+}
+#cabecera{
+border:1px solid black;
+display: flex;
+justify-content:space-between;
+margin: 20px;
+font-family: 'Times New Roman', Times, serif;
+background-color: white;
+}
+#menu{
+    display: flex;
+    justify-content: space-evenly;
+    width: 800px;
+    align-items: center;
+}
+#titulo{
+    margin: 20px;
+}
+#contenido{
+border:1px solid black;
+padding: 20px;
+margin: 20px;
+background-color: white;
+}
+#lista{
+    padding: 20px;
+    background-image: url(img/sh.jpeg);
+    width: 300px;
+}
+img{
+    height: 100px;
+}
